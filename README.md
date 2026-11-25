@@ -13,9 +13,10 @@ My GitHub profile is constantly changing! Here is the current list of repositori
 
   
 When I'm not coding, I'm:
-- learning to play a song I've recently been listening to on piano
-- eating good asian food (jbbq, kbbq, taiwanese, sichuan...)
-- watching the Canucks (times have been better)
+- learning to play a song I've recently been
+listening to on piano
+- playing and watching my many favourite sports (hockey, soccer, badminton, chess...)
+- eating good east asian food (jbbq, kbbq, taiwanese, sichuan...)
 
 <!--
 **ricd99/ricd99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
