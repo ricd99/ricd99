@@ -2,15 +2,10 @@
 
 I study computer science at UBC. 
 
-I enjoy designing sustainable, scalable systems. More specifically, I've been doing a lot of data engineering and machine learning work recently!
-
-Python is what I usually do my work with, and I also have a working knowledge of SQL, JavaScript, Java, and R.
-
-My GitHub profile is constantly changing! Here is the current list of repositories I'm proud of
-- I implemented seven data processing stages in UBC Solar's new real-time data pipeline: [Sunbeam](https://github.com/UBC-Solar/sunbeam)
-- I'm currently developing an Electron + React data dashboard for real-time telemetry at Solar's competitions: [Sunglasses](https://github.com/UBC-Solar/solar-di-v2)
-- I analyzed data from Solar's coast-down tests and produced a comprehensive report with visualizations, a correlation matrix, and a drag-area coefficient: [Coast-down test analysis](https://github.com/UBC-Solar/data_analysis/tree/main/v4/drag_area_coefficient)
-
+Here's some work I did recently that I'm proud of:
+- I redesigned sections of UBC Solar's simulation engine (which involved the enviable task of working with an old codebase no one had touched in over a year!) to support our new race optimization strategy we'll use at FSGP 2026: [Simulation](https://github.com/UBC-Solar/Simulation)
+- I implemented seven data processing stages in Solar's new real-time data pipeline: [Sunbeam](https://github.com/UBC-Solar/sunbeam)
+- I developed an Electron + React data dashboard for real-time telemetry at Solar's competitions: [Sunglasses](https://github.com/UBC-Solar/solar-di-v2)
   
 When I'm not coding, I'm:
 - learning to play a song I've recently been
